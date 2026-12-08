@@ -8,25 +8,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="image/logo.png">
      <title>DUBLON</title>
 </head>
-<style>
-@keyframes profileFadeUp {
-    0% {
-        opacity: 0;
-        transform: translateY(60px);
-    }
-
-    100% {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-.profile-animation {
-    animation: profileFadeUp 1.5s ease-out forwards;
-}
-</style>
 
 <style>
     html {
@@ -49,21 +33,6 @@
         margin-right: auto;
     }
 
-    @keyframes profileFadeUp {
-        0% {
-            opacity: 0;
-            transform: translateY(60px);
-        }
-
-        100% {
-            opacity: 1;
-            transform: translateY(0);
-        }
-    }
-
-    .profile-animation {
-        animation: profileFadeUp 1.5s ease-out forwards;
-    }
 </style>
 
 <body class="bg-white text-white">
@@ -80,7 +49,7 @@
 
     <nav class="absolute left-1/2 -translate-x-1/2 flex items-center gap-10 font-['Sora'] text-sm font-semibold text-black">
 
-        <a href="#home" class="hover:text-[#0001fc] transition">Home</a>
+        <a href="/" class="hover:text-[#0001fc] transition">Home</a>
         <a href="#about" class="hover:text-[#0001fc] transition">About</a>
         <a href="#projects" class="hover:text-[#0001fc] transition">Projects</a>
         <a href="#contacts" class="hover:text-[#0001fc] transition">Contacts</a>
@@ -88,7 +57,7 @@
     </nav>
 
     <a href="mailto:rhenzadrian17@gmail.com" 
-    class="bg-[#0001fc] text-white px-7 py-3 rounded-full font-['Sora'] text-sm font-semibold hover:bg-[#fedf35] hover:text-black transition duration-300"
+    class="bg-[#0001fc] text-white px-7 py-3 rounded-full font-['Sora'] text-sm font-semibold hover:bg-[#fedf35] hover:text-white transition duration-300"
     >
         Hire Me
     </a>
@@ -111,11 +80,13 @@
 
     <section><div class="ml-52 flex flex-wrap gap-3 mt-10">
 
-    <button
-    class="flex items-center gap-2 rounded-full bg-[#0001fc] px-5 py-3 text-white font-semibold hover:bg-[#fedf35] transition">
-        see my latest work
-        <i class="fa-solid fa-circle-right"></i>
-    </button>
+    <a href="#projects"
+    class="flex items-center gap-2 rounded-full bg-[#0001fc] px-5 py-3 text-white font-semibold hover:bg-[#fedf35] hover:text-white transition">
+
+    See My Latest Work
+    <i class="fa-solid fa-circle-right"></i>
+
+</a>
 
     <a href="https://www.facebook.com/rhenz.dublon.7" 
      class="flex items-center gap-2 rounded-full bg-[#fedf35] px-5 py-3 text-white font-semibold hover:bg-[#0001fc] hover:text-white transition duration-300">
@@ -125,18 +96,18 @@
     <img 
     src="image/profile.png"
     alt="My Profile"
-    class="w-100 h-[600px] object-contain ml-[560px] -mt-[500px] profile-animation hover:scale-105 transition duration-300"
+    class="w-100 h-[600px] object-contain ml-[560px] -mt-[500px] hover:scale-105 transition duration-300"
 >
     
     </section>
     
     <section class="relative w-full">
     <div class="flex justify-center pt-20">
-        <h2 class="bg-[#0001fc] text-white
-                   font-['Sora'] font-extrabold
-                   text-6xl px-10 py-2">
-            Get to Know Me
-        </h2>
+        <img 
+    src="image/label.png"
+    alt="My Profile"
+    class="w-50 h-[190px] top-[-100px] object-contain hover:scale-105 transition duration-900"
+>
     </div>
 
 </section>
@@ -176,7 +147,9 @@
 
 
 
-<section class="relative w-full h-[900px]">
+<section 
+id="about"
+class="relative w-full h-[900px]">
 
     <!-- IMAGE 1: BLUE FOLDER -->
     <img
@@ -282,15 +255,67 @@
 
     <img
         src="image/LABEL 2.png"
-        class="absolute top-[-410px] left-1/2 -translate-x-1/2 w-[1000px] max-w-none h-auto object-contain z-10"
+        class="absolute top-[-410px] left-1/2 -translate-x-1/2 w-[1000px] max-w-none h-auto object-contain z-10 hover transition-all duration-300
+    hover:drop-shadow-[0_0_10px_#fedf35]
+    hover:scale-110 cursor-pointer"
     >
     <!-- Skills -->
     <img
-        src="image/softwares orig.png"
-        class="absolute top-[-320px] left-1/2 -translate-x-1/2 w-[1000px] max-w-none h-auto object-contain z-0"
+        src="image/softwares 2.png"
+        class="absolute top-[-350px] left-1/2 -translate-x-1/2 w-[1000px] max-w-none h-auto object-contain z-0"
     >
 
-    <div class="absolute top-[180px] left-1/2 -translate-x-1/2 w-[500px] font-['Sora'] text-white text-[13px] text-center z-30">
+    <img
+        src="image/softwares 1.png"
+        class="absolute top-[80px] left-1/2 -translate-x-1/2 w-[1000px] max-w-none h-auto object-contain z-40"
+    >
+
+     <img
+    src="image/html.png"
+    class="absolute top-[-5px] left-[356px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
+/>
+
+<img
+    src="image/tailwind.png"
+    class="absolute top-[-5px] left-[445px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
+/>
+
+<img
+    src="image/css.png"
+    class="absolute top-[-5px] left-[535px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
+/>
+
+<img
+    src="image/figma.png"
+    class="absolute top-[-5px] left-[620px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
+/>
+
+<img
+    src="image/canva.png"
+    class="absolute top-[5px] left-[720px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
+/>
+
+<img
+    src="image/lightroom.png"
+    class="absolute top-[-5px] left-[826px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
+/>
+
+<img
+    src="image/indesign.png"
+    class="absolute top-[-5px] left-[930px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
+/>
+
+<img
+    src="image/photoshop.png"
+    class="absolute top-[-5px] left-[1020px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
+/>
+
+<img
+    src="image/capcut.png"
+    class="absolute top-[-5px] left-[1120px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
+/>
+
+    <div class="absolute top-[180px] left-1/2 -translate-x-1/2 w-[500px] font-['Sora'] text-white text-[13px] text-center z-50">
     <p>         I have developed a range of skills in design, multimedia, and front-end development. 
                 I enjoy using creative tools to bring ideas to life through visual design, photo and 
                 video editing, and digital content creation. I also have experience building websites 
@@ -300,7 +325,9 @@
         
 
     
-<section class="absolute top-[450px] w-full h-[2900px] bg-[#0001fc] m-0 p-0 overflow-hidden">
+<section 
+    id="projects"
+    class="absolute top-[450px] w-full h-[2900px] bg-[#0001fc] m-0 p-0 overflow-hidden">
 
     <!-- Concave top curve -->
     <div class="absolute top-[-100px] left-[-10%] 
@@ -319,10 +346,29 @@
         class="absolute top-[-10px] left-1/2 -translate-x-1/2 w-[1000px] max-w-none h-auto object-contain z-30"
     >
 
+    <img
+        src="image/project label.png"
+        class="absolute top-[60px] left-1/2 -translate-x-1/2 w-[1000px] max-w-none h-auto object-contain z-30 hover:scale-110 transition-all duration-900"
+    >
+
+    <img
+        src="image/design label.png"
+        class="absolute top-[230px] left-[600px] -translate-x-1/2 w-[300px] max-w-none h-auto object-contain z-50 hover:scale-110 transition-all duration-900"
+    >
+
+    <img
+        src="image/layout label.png"
+        class="absolute top-[300px] left-[1000px] -translate-x-1/2 w-[300px] max-w-none h-auto object-contain z-50 hover:scale-110 transition-all duration-900"
+    >
+
 
     <img
     src="image/tabloid.png"
-    class="absolute top-[500px] left-[-100px] w-[1150px] max-w-none h-auto object-contain z-40"
+    class="absolute top-[500px] left-[-100px] w-[1150px] max-w-none h-auto object-contain z-60  transition-all duration-900 ease-out
+    hover:-translate-y-3
+    hover:scale-110
+    hover:brightness-125
+    hover:drop-shadow-[0_0_15px_#00aaff]"
     >
 
     <img
@@ -367,7 +413,11 @@ class = "absolute top-[580px] right-[-50px] w-[950px] z-50"
 
  <img
     src="image/creative gallery.png"
-    class="absolute top-[1400px] left-[400px] w-[1180px] max-w-none h-auto object-contain z-40"
+    class="absolute top-[1400px] left-[400px] w-[1180px] max-w-none h-auto object-contain z-60  transition-all duration-900 ease-out
+    hover:-translate-y-3
+    hover:scale-110
+    hover:brightness-125
+    hover:drop-shadow-[0_0_15px_#00aaff]"
 >
 <img
     src="image/line box.png"
@@ -410,15 +460,19 @@ class = "absolute top-[1330px] left-[-50px] w-[950px]"
 
     <img
     src="image/prototype.png"
-    class="absolute top-[2000px] left-[50px] w-[850px] max-w-none h-auto object-contain z-40"
+    class="absolute top-[2000px] left-[50px] w-[850px] max-w-none h-auto object-contain z-60 transition-all duration-900 ease-out
+    hover:-translate-y-3
+    hover:scale-110
+    hover:brightness-125
+    hover:drop-shadow-[0_0_15px_#00aaff]"
     >
 
      <img
     src="image/line box.png"
-class = "absolute top-[2080px] right-[-50px] w-[950px] z-50"
+class = "absolute top-[2080px] right-[10px] w-[950px] z-50"
 >
 
-<div class="absolute top-[2150px] right-[200px] w-[450px] font-['Sora'] text-white z-50">
+<div class="absolute top-[2150px] right-[250px] w-[450px] font-['Sora'] text-white z-50">
 
         <p class="text-sm tracking-[4px] text-blue-200 mb-4">
            PROJECT 03
@@ -471,33 +525,33 @@ class = "absolute top-[2080px] right-[-50px] w-[950px] z-50"
 
         <!-- PHONE -->
         <a href="tel:09850649940"
-        class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#16a34a] to-[#4ade80] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 hover:shadow-lg transition duration-300">
+        class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#16a34a] to-[#4ade80] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 hover:shadow-lg transition duration-900">
             <i class="fa-solid fa-phone"></i>
             09850649940
         </a>
 
         <!-- FACEBOOK -->
         <a href="https://www.facebook.com/rhenz.dublon.7"
-        class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0866ff] to-[#4599ff] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 hover:shadow-lg transition duration-300">
+        class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0866ff] to-[#4599ff] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 hover:shadow-lg transition duration-900">
             <i class="fa-brands fa-square-facebook"></i>
             @Rhenz Dublon
         </a>
 
         <!-- INSTAGRAM -->
         <a href="https://www.instagram.com/rhnzdbln/"
-        class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#833ab4] via-[#e1306c] to-[#f77737] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 hover:shadow-lg transition duration-300">
+        class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#833ab4] via-[#e1306c] to-[#f77737] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 hover:shadow-lg transition duration-900">
             <i class="fa-brands fa-instagram"></i>
             @rhnzdbln
         </a>
 
         <!-- EMAIL -->
         <a href="mailto:rhenzadrian17@gmail.com"
-        class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0001fc] to-[#4f46e5] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 hover:shadow-lg transition duration-300">
+        class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0001fc] to-[#4f46e5] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 hover:shadow-lg transition duration-900">
             <i class="fa-solid fa-square-envelope"></i>
             rhenzadrian17@gmail.com
         </a>
 
-         <p class="font-['Sora'] text-[#0001fc] text-center text-4xl mt-[100px] mx-auto">
+         <p class="font-['Sora'] text-[#0001fc] text-center text-4xl mt-[200px] mx-auto">
     "Every experience is a new perspective, and every idea is an <br>
     opportunity to create something meaningful."
 </p>
@@ -507,14 +561,22 @@ class = "absolute top-[2080px] right-[-50px] w-[950px] z-50"
 
 
 <!-- MY EXHIBIT VISIT -->
-<section id="gallery" class="absolute top-[4000px] left-0 w-full min-h-[500px] bg-[#0001fc] flex flex-col justify-center items-center py-16">
+<section id="gallery" class="absolute top-[4100px] w-full min-h-[500px] bg-[#0001fc] flex flex-col justify-start items-center py-8 pb-12">
 
     <!-- LABEL -->
-    <h2 class="font-['Sora'] text-white text-6xl font-extrabold tracking-widest mb-10">
-        MY EXHIBIT VISIT
-    </h2>
+    <section class="relative w-full flex justify-center">
 
-    <p class="font-['Sora'] text-white text-3xl tracking-widest mb-8 -mt-6">
+        <div class="w-[1200px] h-[350px] flex justify-center items-center hover:scale-105 transition-transform duration-300">
+    <img
+        src="image/exhibit.png"
+        alt="exhibit"
+        class="w-full h-full object-contain"
+    >
+</div>
+
+    </section>
+
+    <p class="font-['Sora'] text-white text-3xl tracking-widest mb-8 -mt-3">
     (DECEMBER 7, 2026)
 </p>
 
@@ -535,7 +597,7 @@ class = "absolute top-[2080px] right-[-50px] w-[950px] z-50"
 
    
 <!-- THREE LANDSCAPE IMAGES WITH HOVER CAPTIONS -->
-<div class="flex justify-center items-center gap-8">
+<div class="flex justify-center items-center gap-8 ">
 
     <!-- PHOTO 1 -->
     <div class="group relative w-[350px] h-[200px] overflow-hidden rounded-xl shadow-md cursor-pointer">
@@ -543,7 +605,7 @@ class = "absolute top-[2080px] right-[-50px] w-[950px] z-50"
              alt="Exhibit photo 1"
              class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
 
-        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex justify-center items-center p-5">
+        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-900 flex justify-center items-center p-5">
             <p class="font-['Sora'] text-white text-center text-sm">
                 With my groupmates visiting multiple creative works in display.
             </p>
@@ -556,7 +618,7 @@ class = "absolute top-[2080px] right-[-50px] w-[950px] z-50"
              alt="Exhibit photo 2"
              class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
 
-        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex justify-center items-center p-5">
+        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-900 flex justify-center items-center p-5">
             <p class="font-['Sora'] text-white text-center text-sm">
                 The room where we got to see interactive games.
             </p>
@@ -569,7 +631,7 @@ class = "absolute top-[2080px] right-[-50px] w-[950px] z-50"
              alt="Exhibit photo 3"
              class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
 
-        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex justify-center items-center p-5">
+        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-900 flex justify-center items-center p-5">
             <p class="font-['Sora'] text-white text-center text-sm">
                 Trying out a game where I fight a robot.
             </p>
