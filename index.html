@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.tailwindcss.com"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+     <title>DUBLON</title>
+</head>
+<style>
+@keyframes profileFadeUp {
+    0% {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.profile-animation {
+    animation: profileFadeUp 1.5s ease-out forwards;
+}
+</style>
+
+<style>
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        overflow-x: auto;
+        background: white;
+    }
+
+    /* Keeps the original website layout dimensions */
+    #site-canvas {
+        position: relative;
+        width: 1600px;
+        min-width: 1600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    @keyframes profileFadeUp {
+        0% {
+            opacity: 0;
+            transform: translateY(60px);
+        }
+
+        100% {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .profile-animation {
+        animation: profileFadeUp 1.5s ease-out forwards;
+    }
+</style>
+
+<body class="bg-white text-white">
+
+<div id="site-canvas">
+
+<header class="relative w-full flex items-center justify-between px-16 py-3 border-b border-gray-300">
+
+    <img
+        src="./image/logo.png"
+        alt="Website Logo"
+        class="w-16 h-16 object-contain"
+    >
+
+    <nav class="absolute left-1/2 -translate-x-1/2 flex items-center gap-10 font-['Sora'] text-sm font-semibold text-black">
+
+        <a href="#home" class="hover:text-[#0001fc] transition">Home</a>
+        <a href="#about" class="hover:text-[#0001fc] transition">About</a>
+        <a href="#projects" class="hover:text-[#0001fc] transition">Projects</a>
+        <a href="#contacts" class="hover:text-[#0001fc] transition">Contacts</a>
+
+    </nav>
+
+    <a href="mailto:rhenzadrian17@gmail.com" 
+    class="bg-[#0001fc] text-white px-7 py-3 rounded-full font-['Sora'] text-sm font-semibold hover:bg-[#fedf35] hover:text-black transition duration-300"
+    >
+        Hire Me
+    </a>
+
+</header>
+
+        <div class="font-['Sora'] ml-52 mx-auto mt-20"> 
+        <h1 class="text-black text-6xl font-bold">Hi, I'm Rhenz!<br>
+        I design ideas and <br> create possibilities.</h1>
+
+        <p class="text-gray-600 font-regular text-sm mt-5 leading-relaxed">
+        I am a student developer with a keen eye for creative design <br>
+        and a passion for turning ideas into meaningful digital experiences. <br>
+        I enjoy exploring different design concepts, experimenting <br>
+        with visual elements, and developing websites that combine <br>
+        creativity with functionality.
+        </p>
+    </div>
+    </section>
+
+    <section><div class="ml-52 flex flex-wrap gap-3 mt-10">
+
+    <button
+    class="flex items-center gap-2 rounded-full bg-[#0001fc] px-5 py-3 text-white font-semibold hover:bg-[#fedf35] transition">
+        see my latest work
+        <i class="fa-solid fa-circle-right"></i>
+    </button>
+
+    <a href="https://www.facebook.com/rhenz.dublon.7" 
+     class="flex items-center gap-2 rounded-full bg-[#fedf35] px-5 py-3 text-white font-semibold hover:bg-[#0001fc] hover:text-white transition duration-300">
+        send me a message
+    </a>
+
+    <img 
+    src="image/profile.png"
+    alt="My Profile"
+    class="w-100 h-[600px] object-contain ml-[560px] -mt-[500px] profile-animation hover:scale-105 transition duration-300"
+>
+    
+    </section>
+    
+    <section class="relative w-full">
+    <div class="flex justify-center pt-20">
+        <h2 class="bg-[#0001fc] text-white
+                   font-['Sora'] font-extrabold
+                   text-6xl px-10 py-2">
+            Get to Know Me
+        </h2>
+    </div>
+
+</section>
+
+
+    <section class="flex justify-center items-center w-full">
+    <video 
+        id="myVideo"
+        controls
+        autoplay
+        playsinline
+        loop
+        class="w-[1400px] h-auto object-contain"
+    >
+        <source src="video/video.mp4" type="video/mp4">
+    </video>
+</section>
+
+<script>
+    const video = document.getElementById("myVideo");
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                video.play();
+            } else {
+                video.pause();
+            }
+        });
+    }, {
+        threshold: 0.5
+    });
+
+    observer.observe(video);
+</script>
+
+
+
+
+<section class="relative w-full h-[900px]">
+
+    <!-- IMAGE 1: BLUE FOLDER -->
+    <img
+        src="image/about me (folder).png"
+        class="absolute top-[20px] left-40 w-[1200px] z-0"
+    >
+
+    <!-- IMAGE 2: STARS -->
+    <img
+        src="image/star 1.png"
+        class="absolute top-[40px] left-[900px] w-[160px] z-10 animate-[spin_10s_linear_infinite]
+           origin-center"
+    >
+
+    <img
+        src="image/star 2.png"
+        class="absolute top-[140px] left-[1010px] w-[100px] z-10 animate-[spin_10s_linear_infinite]
+           origin-center"
+    >
+
+    <!-- IMAGE 3: YOUR PICTURE -->
+    <img
+        src="image/about me (me).png"
+        class="absolute top-0 left-40 w-[500px] z-20 duration-75 hover:scale-110"
+    >
+
+    <!-- ABOUT ME TEXT -->
+    <div class="absolute left-[40%] top-[170px] w-[39%]
+                font-['Sora'] text-white z-30">
+
+        <h2 class="text-4xl md:text-5xl font-extrabold mb-6">
+            About Me
+        </h2>
+
+        <div class="text-xs md:text-sm font-regular leading-relaxed space-y-4">
+
+            <p>
+                My name is Rhenz Adrian Dublon, originally from <br>
+                Quezon Province and currently residing in Roxas City,<br>
+                Capiz.
+            </p>
+
+            <p>
+                I wasn't particularly interested in technology growing<br>
+                up, but I eventually realized how essential it has<br>
+                become in our lives. This inspired me to explore coding<br>
+                and its opportunities in today's world.
+            </p>
+
+            <p>
+                My motivation comes from my passion for multimedia <br>
+                arts and journalism, where I discovered how creativity<br>
+                and information can connect with people and make a<br>
+                meaningful impact.
+            </p>
+
+        </div>
+
+
+<!-- EDUCATION TEXT -->
+<div class="absolute top-[30px] left-[490px] w-[200px]
+            font-['Sora'] text-white z-30">
+
+    <h2 class="text-2xl font-extrabold mb-2">
+        Education
+    </h2>
+
+    <div class="text-[10.5px] leading-relaxed space-y-2">
+
+        <div>
+            <h3 class="font-bold text-sm">ELEMENTARY:</h3>
+            <p class="font-semibold">2013–2017</p>
+            <p>Eastern Quezon College</p>
+        </div>
+
+        <div>
+            <h3 class="font-bold text-sm">JUNIOR HIGH:</h3>
+            <p class="font-semibold">2017–2018</p>
+            <p>Gumaca National <br> High School</p>
+        </div>
+
+        <div>
+            <p class="font-bold">2018–2023</p>
+            <p>Roxas City School for <br> Philippine Craftsmen</p>
+        </div>
+
+        <div>
+            <h3 class="font-bold text-sm">SENIOR HIGH:</h3>
+            <p class="font-semibold">2023–2024</p>
+            <p>Saint Mary Academy of <br> Guindulman, Bohol, Inc.</p>
+        </div>
+
+        <div>
+            <p class="font-bold">2024–2025</p>
+            <p>Roxas City School for <br>Philippine Craftsmen</p>
+        </div>
+
+</div>
+
+</section>
+
+<section class="relative w-full h-[3800px]">
+
+    <img
+        src="image/LABEL 2.png"
+        class="absolute top-[-410px] left-1/2 -translate-x-1/2 w-[1000px] max-w-none h-auto object-contain z-10"
+    >
+    <!-- Skills -->
+    <img
+        src="image/softwares orig.png"
+        class="absolute top-[-320px] left-1/2 -translate-x-1/2 w-[1000px] max-w-none h-auto object-contain z-0"
+    >
+
+    <div class="absolute top-[180px] left-1/2 -translate-x-1/2 w-[500px] font-['Sora'] text-white text-[13px] text-center z-30">
+    <p>         I have developed a range of skills in design, multimedia, and front-end development. 
+                I enjoy using creative tools to bring ideas to life through visual design, photo and 
+                video editing, and digital content creation. I also have experience building websites 
+                using HTML, CSS, and Tailwind CSS. I continuously explore new techniques and improve 
+                my abilities to create meaningful, creative, and functional digital experiences.</p>
+        </div>
+        
+
+    
+<section class="absolute top-[450px] w-full h-[2900px] bg-[#0001fc] m-0 p-0 overflow-hidden">
+
+    <!-- Concave top curve -->
+    <div class="absolute top-[-100px] left-[-10%] 
+        w-[120%] h-[200px] 
+        bg-white rounded-[50%] z-20">
+    </div>
+
+    <div class="absolute bottom-[-100px] left-[-10%]
+    w-[120%] h-[200px]
+    bg-white rounded-[50%] z-20">
+</div>
+
+    <!-- Laptop -->
+    <img
+        src="image/project.png"
+        class="absolute top-[-10px] left-1/2 -translate-x-1/2 w-[1000px] max-w-none h-auto object-contain z-30"
+    >
+
+
+    <img
+    src="image/tabloid.png"
+    class="absolute top-[500px] left-[-100px] w-[1150px] max-w-none h-auto object-contain z-40"
+    >
+
+    <img
+    src="image/line box.png"
+class = "absolute top-[580px] right-[-50px] w-[950px] z-50"
+>
+
+<div class="absolute top-[650px] right-[200px] w-[450px] font-['Sora'] text-white z-50">
+
+        <p class="text-sm tracking-[4px] text-blue-200 mb-4">
+           PROJECT 01
+        </p>
+
+        <h1 class="text-5xl font-bold mb-6">
+            HSE Tabloid
+        </h1>
+
+        <p class="text-base leading-8 text-white/80 mb-8">
+            A campus newspaper issue showcasing news, stories,
+            and creative content through an organized and visually
+            engaging editorial layout.
+        </p>
+
+        <!-- ROLE -->
+        <div class="mb-6">
+            <h2 class="text-lg font-bold mb-2">My Role</h2>
+            <p class="text-white/80">
+                Layout Artist
+            </p>
+        </div>
+
+        <!-- TOOLS -->
+        <div class="mb-8">
+            <h2 class="text-lg font-bold mb-2">Tools Used</h2>
+            <p class="text-white/80">
+                Canva · Adobe Photoshop · Adobe Indesign
+            </p>
+        </div>
+
+    </div>
+
+
+ <img
+    src="image/creative gallery.png"
+    class="absolute top-[1400px] left-[400px] w-[1180px] max-w-none h-auto object-contain z-40"
+>
+<img
+    src="image/line box.png"
+class = "absolute top-[1330px] left-[-50px] w-[950px]"
+>
+
+<div class="absolute top-[1400px] left-[200px] w-[450px] font-['Sora'] text-white z-50">
+
+        <p class="text-sm tracking-[4px] text-blue-200 mb-4">
+           PROJECT 02
+        </p>
+
+        <h1 class="text-5xl font-bold mb-6">
+            Creative Gallery
+        </h1>
+
+        <p class="text-base leading-8 text-white/80 mb-8">
+            A midterm project for ITE-1 showcasing
+            my creative works and design skills through 
+            a visually appealing gallery layout.
+        </p>
+
+        <!-- ROLE -->
+        <div class="mb-6">
+            <h2 class="text-lg font-bold mb-2">My Role</h2>
+            <p class="text-white/80">
+                UI/UX Designer
+            </p>
+        </div>
+
+        <!-- TOOLS -->
+        <div class="mb-8">
+            <h2 class="text-lg font-bold mb-2">Tools Used</h2>
+            <p class="text-white/80">
+                CSS · HTML · Adobe Photoshop
+            </p>
+        </div>
+
+    </div>
+
+    <img
+    src="image/prototype.png"
+    class="absolute top-[2000px] left-[50px] w-[850px] max-w-none h-auto object-contain z-40"
+    >
+
+     <img
+    src="image/line box.png"
+class = "absolute top-[2080px] right-[-50px] w-[950px] z-50"
+>
+
+<div class="absolute top-[2150px] right-[200px] w-[450px] font-['Sora'] text-white z-50">
+
+        <p class="text-sm tracking-[4px] text-blue-200 mb-4">
+           PROJECT 03
+        </p>
+
+        <h1 class="text-5xl font-bold mb-6">
+            HCI Prototype
+        </h1>
+
+        <p class="text-base leading-8 text-white/80 mb-8">
+            A prototype for a human-computer interaction project showcasing
+            user interface and experience design principles.
+        </p>
+
+        <!-- ROLE -->
+        <div class="mb-6">
+            <h2 class="text-lg font-bold mb-2">My Role</h2>
+            <p class="text-white/80">
+                UI/UX Designer
+            </p>
+        </div>
+
+        <!-- TOOLS -->
+        <div class="mb-8">
+            <h2 class="text-lg font-bold mb-2">Tools Used</h2>
+            <p class="text-white/80">
+                Canva · Adobe Photoshop · Figma
+            </p>
+        </div>
+
+    </div>
+
+
+</section>
+
+
+
+<section id="contacts" class="absolute top-[3400px] left-0 w-full min-h-[250px] bg-white flex flex-col justify-center items-center">
+
+    <!-- SOCIALS LABEL -->
+    <h1 class="font-['Sora'] text-[#0001fc] text-5xl font-extrabold tracking-widest mb-6">
+        FOLLOW ME ON MY SOCIALS
+    </h1>
+
+    <p class="font-['Sora'] text-gray-500 text-lg mb-5">
+    Let's connect and stay in touch!
+</p>
+
+    <div class="flex flex-wrap justify-center items-center gap-5 py-8">
+
+        <!-- PHONE -->
+        <a href="tel:09850649940"
+        class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#16a34a] to-[#4ade80] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 hover:shadow-lg transition duration-300">
+            <i class="fa-solid fa-phone"></i>
+            09850649940
+        </a>
+
+        <!-- FACEBOOK -->
+        <a href="https://www.facebook.com/rhenz.dublon.7"
+        class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0866ff] to-[#4599ff] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 hover:shadow-lg transition duration-300">
+            <i class="fa-brands fa-square-facebook"></i>
+            @Rhenz Dublon
+        </a>
+
+        <!-- INSTAGRAM -->
+        <a href="https://www.instagram.com/rhnzdbln/"
+        class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#833ab4] via-[#e1306c] to-[#f77737] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 hover:shadow-lg transition duration-300">
+            <i class="fa-brands fa-instagram"></i>
+            @rhnzdbln
+        </a>
+
+        <!-- EMAIL -->
+        <a href="mailto:rhenzadrian17@gmail.com"
+        class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0001fc] to-[#4f46e5] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 hover:shadow-lg transition duration-300">
+            <i class="fa-solid fa-square-envelope"></i>
+            rhenzadrian17@gmail.com
+        </a>
+
+         <p class="font-['Sora'] text-[#0001fc] text-center text-4xl mt-[100px] mx-auto">
+    "Every experience is a new perspective, and every idea is an <br>
+    opportunity to create something meaningful."
+</p>
+
+    </div>
+</section>
+
+
+<!-- MY EXHIBIT VISIT -->
+<section id="gallery" class="absolute top-[4000px] left-0 w-full min-h-[500px] bg-[#0001fc] flex flex-col justify-center items-center py-16">
+
+    <!-- LABEL -->
+    <h2 class="font-['Sora'] text-white text-6xl font-extrabold tracking-widest mb-10">
+        MY EXHIBIT VISIT
+    </h2>
+
+    <p class="font-['Sora'] text-white text-3xl tracking-widest mb-8 -mt-6">
+    (DECEMBER 7, 2026)
+</p>
+
+   <p class="font-['Sora'] text-white text-sm text-center max-w-[1050px] leading-relaxed mb-8 mx-auto">
+    The system I enjoyed the most was Singhvengers because it challenged my thinking and 
+    encouraged me to carefully consider each answer to win the game.
+
+    Through this experience, I learned that the game tests not only one's knowledge 
+    but also problem-solving skills and critical thinking. It was both fun and challenging, 
+    allowing me to appreciate the importance of creativity, logical reasoning, and 
+    making thoughtful decisions.
+
+    Looking ahead, I hope to develop an interactive game that challenges people to distinguish truth 
+    from misinformation in an enjoyable and engaging way. This idea is deeply connected to my passion 
+    for journalism, as I believe such a platform could encourage people to become more informed, 
+    critical, and vigilant citizens, especially in a society where misinformation continues to spread.
+</p>
+
+   
+<!-- THREE LANDSCAPE IMAGES WITH HOVER CAPTIONS -->
+<div class="flex justify-center items-center gap-8">
+
+    <!-- PHOTO 1 -->
+    <div class="group relative w-[350px] h-[200px] overflow-hidden rounded-xl shadow-md cursor-pointer">
+        <img src="image/photo_1.jpg"
+             alt="Exhibit photo 1"
+             class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+
+        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex justify-center items-center p-5">
+            <p class="font-['Sora'] text-white text-center text-sm">
+                With my groupmates visiting multiple creative works in display.
+            </p>
+        </div>
+    </div>
+
+    <!-- PHOTO 2 -->
+    <div class="group relative w-[350px] h-[200px] overflow-hidden rounded-xl shadow-md cursor-pointer">
+        <img src="image/photo_2.jpg"
+             alt="Exhibit photo 2"
+             class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+
+        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex justify-center items-center p-5">
+            <p class="font-['Sora'] text-white text-center text-sm">
+                The room where we got to see interactive games.
+            </p>
+        </div>
+    </div>
+
+    <!-- PHOTO 3 -->
+    <div class="group relative w-[350px] h-[200px] overflow-hidden rounded-xl shadow-md cursor-pointer">
+        <img src="image/photo_3.jpg"
+             alt="Exhibit photo 3"
+             class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+
+        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex justify-center items-center p-5">
+            <p class="font-['Sora'] text-white text-center text-sm">
+                Trying out a game where I fight a robot.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+
+</section>
+
+
+</section>
+
+
+</body>
+</html>
