@@ -76,13 +76,13 @@
          class="w-full max-w-[320px] sm:max-w-[400px] md:max-w-none max-h-[600px] mx-auto object-contain hover:scale-105 transition duration-300">
 </section>
 
-<!-- LABEL + VIDEO -->
+<!-- VIDEO -->
 <section class="flex justify-center pt-12 md:pt-20 px-4">
-    <img src="image/label.png" alt="Label" class="h-24 sm:h-36 md:h-[190px] w-auto object-contain hover:scale-105 transition duration-300">
+    <img src="image/label.png" alt="Label" class="h-24 sm:h-36 md:h-[190px] w-auto object-contain hover:scale-105 transition duration-900">
 </section>
 
 <section class="flex justify-center w-full px-2 sm:px-4 lg:px-0 pb-12 md:pb-20">
-    <video id="myVideo" controls autoplay muted playsinline loop class="w-full max-w-[1400px] h-auto object-contain">
+    <video id="myVideo" controls autoplay playsinline loop class="w-full max-w-[1400px] h-auto object-contain">
         <source src="video/video.mp4" type="video/mp4">
     </video>
 </section>
@@ -94,42 +94,68 @@
     }, { threshold: 0.5 }).observe(video);
 </script>
 
-<!-- ABOUT -->
-<section id="about" class="relative max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-0 text-white">
-    <div class="about-folder relative px-6 py-10 md:px-12 md:py-16 lg:px-16 lg:py-20 grid gap-8 md:grid-cols-[1fr_1.4fr] lg:grid-cols-[360px_1fr_220px] items-center">
+<!-- ABOUT ME -->
+<section id="about" class="px-0">
+    <div class="aw">
+        <img src="image/about me (folder).png" alt="" class="ab f" style="--l:10;--t:1.25;--w:75">
+        <img src="image/star 1.png" alt="" class="ab st s1" style="--l:56.25;--t:2.5;--w:10">
+        <img src="image/star 2.png" alt="" class="ab st s2" style="--l:63.125;--t:8.75;--w:6.25">
+        <img src="image/about me (me).png" alt="Rhenz" class="ab me" style="--l:10;--t:0;--w:31.25">
 
-        <img src="image/star 1.png" alt="" class="hidden md:block absolute top-[4%] right-[22%] w-[9%] animate-[spin_10s_linear_infinite] pointer-events-none">
-        <img src="image/star 2.png" alt="" class="hidden md:block absolute top-[14%] right-[14%] w-[6%] animate-[spin_10s_linear_infinite] pointer-events-none">
-
-        <img src="image/about me (me).png" alt="Rhenz" class="w-full max-w-[260px] sm:max-w-[320px] md:max-w-none mx-auto hover:scale-105 transition duration-300 md:-mt-16 lg:-mt-24">
-
-        <div>
-            <h2 class="text-4xl md:text-5xl font-extrabold mb-6">About Me</h2>
-            <div class="text-xs md:text-sm leading-relaxed space-y-4 max-w-md">
-                <p>My name is Rhenz Adrian Dublon, originally from Quezon Province and currently residing in Roxas City, Capiz.</p>
-                <p>I wasn't particularly interested in technology growing up, but I eventually realized how essential it has become in our lives. This inspired me to explore coding and its opportunities in today's world.</p>
-                <p>My motivation comes from my passion for multimedia arts and journalism, where I discovered how creativity and information can connect with people and make a meaningful impact.</p>
+        <div class="ab txt" style="--l:40;--t:9;--w:39">
+            <h2>About Me</h2>
+            <div class="body">
+                <p>My name is Rhenz Adrian Dublon, originally from <br class="lgbr">Quezon Province and currently residing in Roxas City,<br class="lgbr"> Capiz.</p>
+                <p>I wasn't particularly interested in technology growing<br class="lgbr"> up, but I eventually realized how essential it has<br class="lgbr"> become in our lives. This inspired me to explore coding<br class="lgbr"> and its opportunities in today's world.</p>
+                <p>My motivation comes from my passion for multimedia <br class="lgbr">arts and journalism, where I discovered how creativity<br class="lgbr"> and information can connect with people and make a<br class="lgbr"> meaningful impact.</p>
             </div>
         </div>
 
-        <div class="md:col-span-2 lg:col-span-1">
-            <h2 class="text-2xl font-extrabold mb-3">Education</h2>
-            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-1 gap-4 lg:gap-3 text-[11px] leading-relaxed">
-                <div><h3 class="font-bold text-sm">ELEMENTARY:</h3><p class="font-semibold">2013–2017</p><p>Eastern Quezon College</p></div>
-                <div><h3 class="font-bold text-sm">JUNIOR HIGH:</h3><p class="font-semibold">2017–2018</p><p>Gumaca National High School</p>
-                     <p class="font-bold mt-1">2018–2023</p><p>Roxas City School for Philippine Craftsmen</p></div>
-                <div><h3 class="font-bold text-sm">SENIOR HIGH:</h3><p class="font-semibold">2023–2024</p><p>Saint Mary Academy of Guindulman, Bohol, Inc.</p>
-                     <p class="font-bold mt-1">2024–2025</p><p>Roxas City School for Philippine Craftsmen</p></div>
+        <div class="ab edu" style="--l:70.625;--t:12.5;--w:12.5">
+            <h2>Education</h2>
+            <div class="el">
+                <div class="ei"><h3>ELEMENTARY:</h3><p class="yr">2013–2017</p><p>Eastern Quezon College</p></div>
+                <div class="ei"><h3>JUNIOR HIGH:</h3><p class="yr">2017–2018</p><p>Gumaca National <br class="lgbr">High School</p></div>
+                <div class="ei"><p class="yr b">2018–2023</p><p>Roxas City School for <br class="lgbr">Philippine Craftsmen</p></div>
+                <div class="ei"><h3>SENIOR HIGH:</h3><p class="yr">2023–2024</p><p>Saint Mary Academy of <br class="lgbr">Guindulman, Bohol, Inc.</p></div>
+                <div class="ei"><p class="yr b">2024–2025</p><p>Roxas City School for <br class="lgbr">Philippine Craftsmen</p></div>
             </div>
         </div>
     </div>
 </section>
+<style>
+    @keyframes star-spin { to { transform: rotate(360deg); } }
+    .aw { container-type: inline-size; display: flex; flex-direction: column; gap: 1.5rem; max-width: 640px; margin: 0 auto; padding: 0 1rem; color: #fff; font-size: 1rem; }
+    .f, .st, .lgbr { display: none; }
+    .me { width: 60%; max-width: 260px; margin: 0 auto; transition: transform .1s; }
+    .me:hover { transform: scale(1.1); }
+    .st { animation: star-spin 10s linear infinite; transform-origin: center; }
+    .txt { background: #0001fc; border-radius: 1.5rem; padding: 1.75rem 1.5rem; }
+    .edu { background: #021650; border-radius: 1.5rem; padding: 1.75rem 1.5rem; }
+    .txt h2 { font-size: 2.25em; font-weight: 800; margin-bottom: .6em; }
+    .txt .body { font-size: .9em; line-height: 1.625; }
+    .txt .body p + p { margin-top: 1rem; }
+    .edu h2 { font-size: 1.5em; font-weight: 800; margin-bottom: .5em; }
+    .el { font-size: .8em; line-height: 1.6; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .ei h3 { font-weight: 700; font-size: 1.2em; }
+    .yr { font-weight: 600; } .yr.b { font-weight: 700; }
+    @media (min-width: 1024px) {
+        .aw { display: block; position: relative; max-width: 1600px; padding: 0; aspect-ratio: 16 / 9; font-size: max(1cqw, 10px); }
+        .ab { position: absolute; left: calc(var(--l) * 1cqw); top: calc(var(--t) * 1cqw); width: calc(var(--w) * 1cqw); max-width: none; margin: 0; }
+        .f { display: block; z-index: 0; } .st { display: block; z-index: 10; } .lgbr { display: inline; }
+        .me { z-index: 20; } .txt, .edu { z-index: 30; background: none; padding: 0; border-radius: 0; }
+        .txt h2 { font-size: 3em; margin-bottom: .5em; }
+        .txt .body { font-size: .875em; line-height: 1.625; }
+        .edu h2 { font-size: 1.5em; margin-bottom: .33em; }
+        .el { display: block; font-size: .65625em; line-height: 1.625; }
+        .ei + .ei { margin-top: .76em; }
+        .ei h3 { font-size: 1.333em; }
+    }
+</style>
 
 
 <!-- SKILLS -->
-<section class="px-2 sm:px-4 pt-16 md:pt-28">
-    <!-- Label and artwork share one grid cell. Everything inside is sized in cqw (1% of this
-         block's width), so the layout scales exactly like the original 1000px design. -->
+<section class="skills-sec px-2 sm:px-4 pt-10 md:pt-16">
     <div class="skills-wrap">
         <img src="image/LABEL 2.png" alt="Skills"
              class="skills-label hover:drop-shadow-[0_0_10px_#fedf35] hover:scale-110 transition-all duration-300 cursor-pointer">
@@ -157,7 +183,7 @@
         </div>
     </div>
 
-    <!-- Phones and tablets: same paragraph below the artwork, since 13px text can't shrink to fit the panel -->
+    <!-- Same paragraph for mobile view -->
     <p class="lg:hidden text-gray-700 text-sm leading-relaxed text-center max-w-xl mx-auto px-4 mt-4">
         I have developed a range of skills in design, multimedia, and front-end development. I enjoy using creative
         tools to bring ideas to life through visual design, photo and video editing, and digital content creation. I
@@ -166,71 +192,96 @@
     </p>
 </section>
 <style>
+    @media (min-width: 1024px) { .skills-sec { padding-top: 0; margin-top: calc(-1 * min(25.625vw, 410px)); } }
     .skills-wrap { display: grid; container-type: inline-size; width: 100%; max-width: 1000px; margin: 0 auto; }
     .skills-label { grid-area: 1 / 1; align-self: start; width: 100%; z-index: 10; }
     .skills-stage { grid-area: 1 / 1; position: relative; margin-top: 6cqw; font-family: 'Sora', sans-serif; }
     .skills-back  { position: absolute; top: 0; left: 0; width: 100%; z-index: 0; }
     .skills-front { position: relative; display: block; width: 100%; margin-top: 43cqw; z-index: 40; }
     .skill-icon   { position: absolute; z-index: 30; max-width: none; object-fit: contain; cursor: pointer;
-                    filter: drop-shadow(0 0 4px rgba(0,0,0,.4)); transition: transform .7s; }
+                    filter: drop-shadow(0 0 4px rgba(0,0,0,.4)); transition: transform .10s; }
     .skill-icon:hover { z-index: 50; transform: scale(1.1); }
     .skills-text  { display: none; position: absolute; top: 53cqw; left: 25cqw; width: 50cqw; z-index: 50;
                     color: #fff; text-align: center; font-size: clamp(11px, 1.3cqw, 13px); }
     @media (min-width: 1024px) { .skills-text { display: block; } }
 </style>
-git commit -m "message"
 
 <!-- PROJECTS -->
-<section id="projects" class="relative bg-[#0001fc] text-white mt-20 md:mt-32 overflow-hidden font-['Sora']">
-    <div class="absolute top-[-50px] md:top-[-100px] left-[-10%] w-[120%] h-[100px] md:h-[200px] bg-white rounded-[50%] z-20"></div>
-    <div class="absolute bottom-[-50px] md:bottom-[-100px] left-[-10%] w-[120%] h-[100px] md:h-[200px] bg-white rounded-[50%] z-20"></div>
+<section id="projects" class="relative bg-[#0001fc] text-white mt-6 lg:mt-0 overflow-hidden font-['Sora']">
+    <div class="absolute top-[-50px] lg:top-[-100px] left-[-10%] w-[120%] h-[100px] lg:h-[200px] bg-white rounded-[50%] z-20"></div>
+    <div class="absolute bottom-[-50px] lg:bottom-[-100px] left-[-10%] w-[120%] h-[100px] lg:h-[200px] bg-white rounded-[50%] z-20"></div>
 
-    <div class="relative z-30 max-w-[1300px] mx-auto px-4 sm:px-8 pt-24 md:pt-40 pb-28 md:pb-44">
-
-        <div class="relative flex justify-center">
-            <img src="image/project.png" alt="" class="w-full max-w-[1000px]">
-            <img src="image/project label.png" alt="Projects" class="absolute top-[6%] left-1/2 -translate-x-1/2 w-full max-w-[1000px] hover:scale-105 transition-all duration-300">
-            <img src="image/design label.png" alt="" class="hidden sm:block absolute top-[28%] left-[8%] w-[22%] hover:scale-110 transition-all duration-300">
-            <img src="image/layout label.png" alt="" class="hidden sm:block absolute top-[36%] right-[8%] w-[22%] hover:scale-110 transition-all duration-300">
+    <div class="proj-inner relative z-30">
+        <div class="hd">
+            <img src="image/project.png" alt="" class="w-full block">
+            <img src="image/project label.png" alt="Projects" class="absolute hover:scale-110 transition-all duration-900" style="position:absolute;left:0;top:7cqw;width:100cqw;z-index:30">
+            <img src="image/design label.png" alt="" class="absolute hover:scale-110 transition-all duration-900" style="position:absolute;left:15cqw;top:24cqw;width:30cqw;z-index:50">
+            <img src="image/layout label.png" alt="" class="absolute hover:scale-110 transition-all duration-900" style="position:absolute;left:55cqw;top:31cqw;width:30cqw;z-index:50">
         </div>
 
-        <!-- Project 1 -->
-        <article class="mt-12 md:mt-20 flex flex-col md:flex-row items-center gap-8">
-            <img src="image/tabloid.png" alt="HSE Tabloid" class="w-full md:w-1/2 object-contain transition-all duration-300 hover:-translate-y-3 hover:scale-105 hover:brightness-125 hover:drop-shadow-[0_0_15px_#00aaff]">
-            <div class="line-box w-full md:w-1/2 p-6 sm:p-10 md:p-14 lg:p-20">
-                <p class="text-sm tracking-[4px] text-blue-200 mb-4">PROJECT 01</p>
-                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">HSE Tabloid</h1>
-                <p class="text-base leading-8 text-white/80 mb-8">A campus newspaper issue showcasing news, stories, and creative content through an organized and visually engaging editorial layout.</p>
-                <div class="mb-6"><h2 class="text-lg font-bold mb-2">My Role</h2><p class="text-white/80">Layout Artist</p></div>
-                <div><h2 class="text-lg font-bold mb-2">Tools Used</h2><p class="text-white/80">Canva · Adobe Photoshop · Adobe Indesign</p></div>
+        <article class="blk" style="--h:56.25">
+            <img src="image/tabloid.png" alt="HSE Tabloid" class="pa hv zi" style="--l:-6.25;--t:0;--w:71.875">
+            <img src="image/line box.png" alt="" class="pa frame" style="--l:43.75;--t:5;--w:59.375">
+            <div class="pa ptext tbox" style="--l:59.375;--t:9.375;--w:28.125">
+                <p class="pn">PROJECT 01</p>
+                <h1>HSE Tabloid</h1>
+                <p class="d">A campus newspaper issue showcasing news, stories, and creative content through an organized and visually engaging editorial layout.</p>
+                <h2>My Role</h2><p class="v">Layout Artist</p>
+                <h2>Tools Used</h2><p class="v">Canva · Adobe Photoshop · Adobe Indesign</p>
             </div>
         </article>
-
-        <!-- Project 2 -->
-        <article class="mt-16 md:mt-24 flex flex-col md:flex-row-reverse items-center gap-8">
-            <img src="image/creative gallery.png" alt="Creative Gallery" class="w-full md:w-1/2 object-contain transition-all duration-300 hover:-translate-y-3 hover:scale-105 hover:brightness-125 hover:drop-shadow-[0_0_15px_#00aaff]">
-            <div class="line-box w-full md:w-1/2 p-6 sm:p-10 md:p-14 lg:p-20">
-                <p class="text-sm tracking-[4px] text-blue-200 mb-4">PROJECT 02</p>
-                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">Creative Gallery</h1>
-                <p class="text-base leading-8 text-white/80 mb-8">A midterm project for ITE-1 showcasing my creative works and design skills through a visually appealing gallery layout.</p>
-                <div class="mb-6"><h2 class="text-lg font-bold mb-2">My Role</h2><p class="text-white/80">UI/UX Designer</p></div>
-                <div><h2 class="text-lg font-bold mb-2">Tools Used</h2><p class="text-white/80">CSS · HTML · Adobe Photoshop</p></div>
+        <article class="blk rev" style="--h:37.5">
+            <img src="image/creative gallery.png" alt="Creative Gallery" class="pa hv zi" style="--l:25;--t:0;--w:73.75">
+            <img src="image/line box.png" alt="" class="pa frame" style="--l:-3.125;--t:-4.375;--w:59.375">
+            <div class="pa ptext tbox" style="--l:12.5;--t:0;--w:28.125">
+                <p class="pn">PROJECT 02</p>
+                <h1>Creative Gallery</h1>
+                <p class="d">A midterm project for ITE-1 showcasing my creative works and design skills through a visually appealing gallery layout.</p>
+                <h2>My Role</h2><p class="v">UI/UX Designer</p>
+                <h2>Tools Used</h2><p class="v">CSS · HTML · Adobe Photoshop</p>
             </div>
         </article>
-
-        <!-- Project 3 -->
-        <article class="mt-16 md:mt-24 flex flex-col md:flex-row items-center gap-8">
-            <img src="image/prototype.png" alt="HCI Prototype" class="w-full md:w-1/2 object-contain transition-all duration-300 hover:-translate-y-3 hover:scale-105 hover:brightness-125 hover:drop-shadow-[0_0_15px_#00aaff]">
-            <div class="line-box w-full md:w-1/2 p-6 sm:p-10 md:p-14 lg:p-20">
-                <p class="text-sm tracking-[4px] text-blue-200 mb-4">PROJECT 03</p>
-                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">HCI Prototype</h1>
-                <p class="text-base leading-8 text-white/80 mb-8">A prototype for a human-computer interaction project showcasing user interface and experience design principles.</p>
-                <div class="mb-6"><h2 class="text-lg font-bold mb-2">My Role</h2><p class="text-white/80">UI/UX Designer</p></div>
-                <div><h2 class="text-lg font-bold mb-2">Tools Used</h2><p class="text-white/80">Canva · Adobe Photoshop · Figma</p></div>
+        <article class="blk" style="--h:56.25">
+            <img src="image/prototype.png" alt="HCI Prototype" class="pa hv zi" style="--l:3.125;--t:0;--w:53.125">
+            <img src="image/line box.png" alt="" class="pa frame" style="--l:40;--t:5;--w:59.375">
+            <div class="pa ptext tbox" style="--l:56.25;--t:9.375;--w:28.125">
+                <p class="pn">PROJECT 03</p>
+                <h1>HCI Prototype</h1>
+                <p class="d">A prototype for a human-computer interaction project showcasing user interface and experience design principles.</p>
+                <h2>My Role</h2><p class="v">UI/UX Designer</p>
+                <h2>Tools Used</h2><p class="v">Canva · Adobe Photoshop · Figma</p>
             </div>
         </article>
     </div>
 </section>
+<style>
+    .proj-inner { max-width: 1600px; margin: 0 auto; container-type: inline-size; padding: 6rem 1rem 7rem; }
+    .hd { position: relative; container-type: inline-size; max-width: 1000px; margin: 0 auto; }
+    .blk { display: flex; flex-direction: column; align-items: center; gap: 2rem; margin-top: 4rem; position: relative; }
+    .blk img.pa { width: 100%; max-width: 560px; }
+    .frame { display: none; }
+    .hv { transition: all .10s ease-out; }
+    .hv:hover { transform: translateY(-.75rem) scale(1.1); filter: brightness(1.25) drop-shadow(0 0 15px #00aaff); }
+    .ptext { font-size: 1rem; width: 100%; }
+    .tbox { border: 1px solid rgba(255,255,255,.35); border-radius: 1.5rem; padding: 1.5rem; }
+    .ptext .pn { font-size: .875em; letter-spacing: .25em; color: #bfdbfe; margin-bottom: 1em; }
+    .ptext h1 { font-size: 2.25em; font-weight: 700; margin-bottom: .5em; }
+    .ptext .d { line-height: 2; color: rgba(255,255,255,.8); margin-bottom: 2em; }
+    .ptext h2 { font-size: 1.125em; font-weight: 700; margin-bottom: .5em; }
+    .ptext .v { color: rgba(255,255,255,.8); margin-bottom: 1.5em; }
+    @media (min-width: 768px) { .blk img.pa { max-width: 640px; } .tbox { padding: 2.5rem; } }
+    @media (min-width: 1024px) {
+        .proj-inner { padding: 0; }
+        .hd { width: 62.5%; height: 31.25cqw; }
+        .blk { display: block; height: calc(var(--h) * 1cqw); margin-top: 0; }
+        .pa { position: absolute; left: calc(var(--l) * 1cqw); top: calc(var(--t) * 1cqw); width: calc(var(--w) * 1cqw) !important; max-width: none !important; }
+        .zi { z-index: 60; }
+        .frame { display: block; z-index: 50; }
+        .tbox { border: 0; padding: 0; z-index: 50; }
+        .ptext { font-size: max(1cqw, 10px); }
+        .ptext h1 { font-size: 3em; }
+    }
+</style>
 
 <!-- CONTACTS -->
 <section id="contacts" class="bg-white px-4 sm:px-8 pt-16 md:pt-24 pb-16 flex flex-col items-center text-center">
@@ -259,7 +310,7 @@ git commit -m "message"
 
 <!-- EXHIBIT -->
 <footer id="gallery" class="bg-[#0001fc] text-white px-4 sm:px-8 py-10 pb-14 flex flex-col items-center">
-    <img src="image/exhibit.png" alt="exhibit" class="w-full max-w-[1200px] max-h-[350px] object-contain hover:scale-105 transition-transform duration-300">
+    <img src="image/exhibit.png" alt="exhibit" class="w-full max-w-[1200px] max-h-[350px] object-contain hover:scale-105 transition-transform duration-900">
 
     <p class="text-xl sm:text-3xl tracking-widest mt-2 mb-8 text-center">(DECEMBER 7, 2026)</p>
 
@@ -276,20 +327,20 @@ git commit -m "message"
 
     <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 w-full max-w-[1100px]">
         <div class="group relative aspect-[7/4] overflow-hidden rounded-xl shadow-md">
-            <img src="image/photo_1.jpg" alt="Exhibit photo 1" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
-            <div class="absolute inset-0 flex items-end md:items-center justify-center p-4 bg-gradient-to-t from-black/80 to-transparent md:bg-black/60 md:opacity-0 md:group-hover:opacity-100 transition duration-300">
+            <img src="image/photo_1.jpg" alt="Exhibit photo 1" class="w-full h-full object-cover transition duration-900 group-hover:scale-110">
+            <div class="absolute inset-0 flex items-end md:items-center justify-center p-4 bg-gradient-to-t from-black/80 to-transparent md:bg-black/60 md:opacity-0 md:group-hover:opacity-100 transition duration-900">
                 <p class="text-center text-sm">With my groupmates visiting multiple creative works in display.</p>
             </div>
         </div>
         <div class="group relative aspect-[7/4] overflow-hidden rounded-xl shadow-md">
-            <img src="image/photo_2.jpg" alt="Exhibit photo 2" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+            <img src="image/photo_2.jpg" alt="Exhibit photo 2" class="w-full h-full object-cover transition duration-900 group-hover:scale-110">
             <div class="absolute inset-0 flex items-end md:items-center justify-center p-4 bg-gradient-to-t from-black/80 to-transparent md:bg-black/60 md:opacity-0 md:group-hover:opacity-100 transition duration-300">
                 <p class="text-center text-sm">The room where we got to see interactive games.</p>
             </div>
         </div>
         <div class="group relative aspect-[7/4] overflow-hidden rounded-xl shadow-md">
-            <img src="image/photo_3.jpg" alt="Exhibit photo 3" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
-            <div class="absolute inset-0 flex items-end md:items-center justify-center p-4 bg-gradient-to-t from-black/80 to-transparent md:bg-black/60 md:opacity-0 md:group-hover:opacity-100 transition duration-300">
+            <img src="image/photo_3.jpg" alt="Exhibit photo 3" class="w-full h-full object-cover transition duration-900 group-hover:scale-110">
+            <div class="absolute inset-0 flex items-end md:items-center justify-center p-4 bg-gradient-to-t from-black/80 to-transparent md:bg-black/60 md:opacity-0 md:group-hover:opacity-100 transition duration-900">
                 <p class="text-center text-sm">Trying out a game where I fight a robot.</p>
             </div>
         </div>
