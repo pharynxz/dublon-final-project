@@ -3,649 +3,269 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <script src="https://cdn.tailwindcss.com"></script>
-     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
     <link rel="icon" type="image/png" href="image/logo.png">
-     <title>DUBLON</title>
+    <title>My Final Project</title>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { margin: 0; overflow-x: hidden; background: white; font-family: 'Sora', sans-serif; }
+        img, video { max-width: 100%; }
+        section[id] { scroll-margin-top: 90px; }
+
+        /* Decorative backgrounds only on tablet and up; phones get plain blue panels */
+        .about-folder { background-color: #0001fc; border-radius: 1.5rem; }
+        .line-box { border: 1px solid rgba(255,255,255,.35); border-radius: 1.5rem; }
+        @media (min-width: 768px) {
+            .about-folder {
+                background: url("image/about me (folder).png") center / 100% 100% no-repeat;
+                border-radius: 0;
+            }
+            .line-box {
+                border: 0;
+                border-radius: 0;
+                background: url("image/line box.png") center / 100% 100% no-repeat;
+            }
+        }
+    </style>
 </head>
 
-<style>
-    html {
-        scroll-behavior: smooth;
-    }
+<body class="bg-white text-black">
 
-    body {
-        margin: 0;
-        padding: 0;
-        overflow-x: auto;
-        background: white;
-    }
+<!-- HEADER -->
+<header class="flex flex-wrap items-center justify-between gap-y-2 px-4 sm:px-8 lg:px-16 py-3 border-b border-gray-300 text-sm font-semibold">
+    <img src="./image/logo.png" alt="Website Logo" class="w-12 h-12 lg:w-16 lg:h-16 object-contain">
 
-    /* Keeps the original website layout dimensions */
-    #site-canvas {
-        position: relative;
-        width: 1600px;
-        min-width: 1600px;
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-</style>
-
-<body class="bg-white text-white">
-
-<div id="site-canvas">
-
-<header class="relative w-full flex items-center justify-between px-16 py-3 border-b border-gray-300">
-
-    <img
-        src="./image/logo.png"
-        alt="Website Logo"
-        class="w-16 h-16 object-contain"
-    >
-
-    <nav class="absolute left-1/2 -translate-x-1/2 flex items-center gap-10 font-['Sora'] text-sm font-semibold text-black">
-
-        <a href="/" class="hover:text-[#0001fc] transition">Home</a>
+    <nav class="order-3 lg:order-2 w-full lg:w-auto flex justify-center gap-6 lg:gap-10">
+        <a href="#top" class="hover:text-[#0001fc] transition">Home</a>
         <a href="#about" class="hover:text-[#0001fc] transition">About</a>
         <a href="#projects" class="hover:text-[#0001fc] transition">Projects</a>
         <a href="#contacts" class="hover:text-[#0001fc] transition">Contacts</a>
-
     </nav>
 
-    <a href="mailto:rhenzadrian17@gmail.com" 
-    class="bg-[#0001fc] text-white px-7 py-3 rounded-full font-['Sora'] text-sm font-semibold hover:bg-[#fedf35] hover:text-white transition duration-300"
-    >
+    <a href="mailto:rhenzadrian17@gmail.com"
+       class="order-2 lg:order-3 bg-[#0001fc] text-white px-5 lg:px-7 py-2.5 lg:py-3 rounded-full hover:bg-[#fedf35] transition duration-300">
         Hire Me
     </a>
-
 </header>
 
-        <div class="font-['Sora'] ml-52 mx-auto mt-20"> 
-        <h1 class="text-black text-6xl font-bold">Hi, I'm Rhenz!<br>
-        I design ideas and <br> create possibilities.</h1>
-
-        <p class="text-gray-600 font-regular text-sm mt-5 leading-relaxed">
-        I am a student developer with a keen eye for creative design <br>
-        and a passion for turning ideas into meaningful digital experiences. <br>
-        I enjoy exploring different design concepts, experimenting <br>
-        with visual elements, and developing websites that combine <br>
-        creativity with functionality.
+<!-- HERO -->
+<section id="top" class="max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16 pt-10 md:pt-16 grid md:grid-cols-2 items-center gap-8">
+    <div>
+        <h1 class="text-4xl sm:text-5xl xl:text-6xl font-bold leading-tight">
+            Hi, I'm Rhenz!<br class="hidden sm:block"> I design ideas and create possibilities.
+        </h1>
+        <p class="text-gray-600 text-sm leading-relaxed mt-5 max-w-md">
+            I am a student developer with a keen eye for creative design and a passion for turning ideas into
+            meaningful digital experiences. I enjoy exploring different design concepts, experimenting with visual
+            elements, and developing websites that combine creativity with functionality.
         </p>
+        <div class="flex flex-wrap gap-3 mt-8 text-sm sm:text-base">
+            <a href="#projects" class="flex items-center gap-2 rounded-full bg-[#0001fc] px-5 py-3 text-white font-semibold hover:bg-[#fedf35] transition">
+                See My Latest Work <i class="fa-solid fa-circle-right"></i>
+            </a>
+            <a href="https://www.facebook.com/rhenz.dublon.7" class="flex items-center gap-2 rounded-full bg-[#fedf35] px-5 py-3 text-white font-semibold hover:bg-[#0001fc] transition duration-300">
+                send me a message
+            </a>
+        </div>
     </div>
-    </section>
-
-    <section><div class="ml-52 flex flex-wrap gap-3 mt-10">
-
-    <a href="#projects"
-    class="flex items-center gap-2 rounded-full bg-[#0001fc] px-5 py-3 text-white font-semibold hover:bg-[#fedf35] hover:text-white transition">
-
-    See My Latest Work
-    <i class="fa-solid fa-circle-right"></i>
-
-</a>
-
-    <a href="https://www.facebook.com/rhenz.dublon.7" 
-     class="flex items-center gap-2 rounded-full bg-[#fedf35] px-5 py-3 text-white font-semibold hover:bg-[#0001fc] hover:text-white transition duration-300">
-        send me a message
-    </a>
-
-    <img 
-    src="image/profile.png"
-    alt="My Profile"
-    class="w-100 h-[600px] object-contain ml-[560px] -mt-[500px] hover:scale-105 transition duration-300"
->
-    
-    </section>
-    
-    <section class="relative w-full">
-    <div class="flex justify-center pt-20">
-        <img 
-    src="image/label.png"
-    alt="My Profile"
-    class="w-50 h-[190px] top-[-100px] object-contain hover:scale-105 transition duration-900"
->
-    </div>
-
+    <img src="image/profile.png" alt="My Profile"
+         class="w-full max-w-[320px] sm:max-w-[400px] md:max-w-none max-h-[600px] mx-auto object-contain hover:scale-105 transition duration-300">
 </section>
 
+<!-- LABEL + VIDEO -->
+<section class="flex justify-center pt-12 md:pt-20 px-4">
+    <img src="image/label.png" alt="Label" class="h-24 sm:h-36 md:h-[190px] w-auto object-contain hover:scale-105 transition duration-300">
+</section>
 
-    <section class="flex justify-center items-center w-full">
-    <video 
-        id="myVideo"
-        controls
-        autoplay
-        playsinline
-        loop
-        class="w-[1400px] h-auto object-contain"
-    >
+<section class="flex justify-center w-full px-2 sm:px-4 lg:px-0 pb-12 md:pb-20">
+    <video id="myVideo" controls autoplay muted playsinline loop class="w-full max-w-[1400px] h-auto object-contain">
         <source src="video/video.mp4" type="video/mp4">
     </video>
 </section>
 
 <script>
     const video = document.getElementById("myVideo");
-
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                video.play();
-            } else {
-                video.pause();
-            }
-        });
-    }, {
-        threshold: 0.5
-    });
-
-    observer.observe(video);
+    new IntersectionObserver((entries) => {
+        entries.forEach(e => e.isIntersecting ? video.play().catch(() => {}) : video.pause());
+    }, { threshold: 0.5 }).observe(video);
 </script>
 
+<!-- ABOUT -->
+<section id="about" class="relative max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-0 text-white">
+    <div class="about-folder relative px-6 py-10 md:px-12 md:py-16 lg:px-16 lg:py-20 grid gap-8 md:grid-cols-[1fr_1.4fr] lg:grid-cols-[360px_1fr_220px] items-center">
 
+        <img src="image/star 1.png" alt="" class="hidden md:block absolute top-[4%] right-[22%] w-[9%] animate-[spin_10s_linear_infinite] pointer-events-none">
+        <img src="image/star 2.png" alt="" class="hidden md:block absolute top-[14%] right-[14%] w-[6%] animate-[spin_10s_linear_infinite] pointer-events-none">
 
-
-<section 
-id="about"
-class="relative w-full h-[900px]">
-
-    <!-- IMAGE 1: BLUE FOLDER -->
-    <img
-        src="image/about me (folder).png"
-        class="absolute top-[20px] left-40 w-[1200px] z-0"
-    >
-
-    <!-- IMAGE 2: STARS -->
-    <img
-        src="image/star 1.png"
-        class="absolute top-[40px] left-[900px] w-[160px] z-10 animate-[spin_10s_linear_infinite]
-           origin-center"
-    >
-
-    <img
-        src="image/star 2.png"
-        class="absolute top-[140px] left-[1010px] w-[100px] z-10 animate-[spin_10s_linear_infinite]
-           origin-center"
-    >
-
-    <!-- IMAGE 3: YOUR PICTURE -->
-    <img
-        src="image/about me (me).png"
-        class="absolute top-0 left-40 w-[500px] z-20 duration-75 hover:scale-110"
-    >
-
-    <!-- ABOUT ME TEXT -->
-    <div class="absolute left-[40%] top-[170px] w-[39%]
-                font-['Sora'] text-white z-30">
-
-        <h2 class="text-4xl md:text-5xl font-extrabold mb-6">
-            About Me
-        </h2>
-
-        <div class="text-xs md:text-sm font-regular leading-relaxed space-y-4">
-
-            <p>
-                My name is Rhenz Adrian Dublon, originally from <br>
-                Quezon Province and currently residing in Roxas City,<br>
-                Capiz.
-            </p>
-
-            <p>
-                I wasn't particularly interested in technology growing<br>
-                up, but I eventually realized how essential it has<br>
-                become in our lives. This inspired me to explore coding<br>
-                and its opportunities in today's world.
-            </p>
-
-            <p>
-                My motivation comes from my passion for multimedia <br>
-                arts and journalism, where I discovered how creativity<br>
-                and information can connect with people and make a<br>
-                meaningful impact.
-            </p>
-
-        </div>
-
-
-<!-- EDUCATION TEXT -->
-<div class="absolute top-[30px] left-[490px] w-[200px]
-            font-['Sora'] text-white z-30">
-
-    <h2 class="text-2xl font-extrabold mb-2">
-        Education
-    </h2>
-
-    <div class="text-[10.5px] leading-relaxed space-y-2">
+        <img src="image/about me (me).png" alt="Rhenz" class="w-full max-w-[260px] sm:max-w-[320px] md:max-w-none mx-auto hover:scale-105 transition duration-300 md:-mt-16 lg:-mt-24">
 
         <div>
-            <h3 class="font-bold text-sm">ELEMENTARY:</h3>
-            <p class="font-semibold">2013–2017</p>
-            <p>Eastern Quezon College</p>
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-6">About Me</h2>
+            <div class="text-xs md:text-sm leading-relaxed space-y-4 max-w-md">
+                <p>My name is Rhenz Adrian Dublon, originally from Quezon Province and currently residing in Roxas City, Capiz.</p>
+                <p>I wasn't particularly interested in technology growing up, but I eventually realized how essential it has become in our lives. This inspired me to explore coding and its opportunities in today's world.</p>
+                <p>My motivation comes from my passion for multimedia arts and journalism, where I discovered how creativity and information can connect with people and make a meaningful impact.</p>
+            </div>
         </div>
 
-        <div>
-            <h3 class="font-bold text-sm">JUNIOR HIGH:</h3>
-            <p class="font-semibold">2017–2018</p>
-            <p>Gumaca National <br> High School</p>
+        <div class="md:col-span-2 lg:col-span-1">
+            <h2 class="text-2xl font-extrabold mb-3">Education</h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-1 gap-4 lg:gap-3 text-[11px] leading-relaxed">
+                <div><h3 class="font-bold text-sm">ELEMENTARY:</h3><p class="font-semibold">2013–2017</p><p>Eastern Quezon College</p></div>
+                <div><h3 class="font-bold text-sm">JUNIOR HIGH:</h3><p class="font-semibold">2017–2018</p><p>Gumaca National High School</p>
+                     <p class="font-bold mt-1">2018–2023</p><p>Roxas City School for Philippine Craftsmen</p></div>
+                <div><h3 class="font-bold text-sm">SENIOR HIGH:</h3><p class="font-semibold">2023–2024</p><p>Saint Mary Academy of Guindulman, Bohol, Inc.</p>
+                     <p class="font-bold mt-1">2024–2025</p><p>Roxas City School for Philippine Craftsmen</p></div>
+            </div>
         </div>
-
-        <div>
-            <p class="font-bold">2018–2023</p>
-            <p>Roxas City School for <br> Philippine Craftsmen</p>
-        </div>
-
-        <div>
-            <h3 class="font-bold text-sm">SENIOR HIGH:</h3>
-            <p class="font-semibold">2023–2024</p>
-            <p>Saint Mary Academy of <br> Guindulman, Bohol, Inc.</p>
-        </div>
-
-        <div>
-            <p class="font-bold">2024–2025</p>
-            <p>Roxas City School for <br>Philippine Craftsmen</p>
-        </div>
-
-</div>
-
+    </div>
 </section>
 
-<section class="relative w-full h-[3800px]">
+<!-- SKILLS -->
+<section class="max-w-[1000px] mx-auto px-4 sm:px-6 pt-16 md:pt-28 text-center">
+    <img src="image/LABEL 2.png" alt="Skills" class="w-full max-w-[700px] mx-auto hover:scale-105 hover:drop-shadow-[0_0_10px_#fedf35] transition-all duration-300 cursor-pointer">
 
-    <img
-        src="image/LABEL 2.png"
-        class="absolute top-[-410px] left-1/2 -translate-x-1/2 w-[1000px] max-w-none h-auto object-contain z-10 hover transition-all duration-300
-    hover:drop-shadow-[0_0_10px_#fedf35]
-    hover:scale-110 cursor-pointer"
-    >
-    <!-- Skills -->
-    <img
-        src="image/softwares 2.png"
-        class="absolute top-[-350px] left-1/2 -translate-x-1/2 w-[1000px] max-w-none h-auto object-contain z-0"
-    >
-
-    <img
-        src="image/softwares 1.png"
-        class="absolute top-[80px] left-1/2 -translate-x-1/2 w-[1000px] max-w-none h-auto object-contain z-40"
-    >
-
-     <img
-    src="image/html.png"
-    class="absolute top-[-5px] left-[356px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
-/>
-
-<img
-    src="image/tailwind.png"
-    class="absolute top-[-5px] left-[445px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
-/>
-
-<img
-    src="image/css.png"
-    class="absolute top-[-5px] left-[535px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
-/>
-
-<img
-    src="image/figma.png"
-    class="absolute top-[-5px] left-[620px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
-/>
-
-<img
-    src="image/canva.png"
-    class="absolute top-[5px] left-[720px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
-/>
-
-<img
-    src="image/lightroom.png"
-    class="absolute top-[-5px] left-[826px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
-/>
-
-<img
-    src="image/indesign.png"
-    class="absolute top-[-5px] left-[930px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
-/>
-
-<img
-    src="image/photoshop.png"
-    class="absolute top-[-5px] left-[1020px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
-/>
-
-<img
-    src="image/capcut.png"
-    class="absolute top-[-5px] left-[1120px] w-[120px] max-w-none h-auto [filter:drop-shadow(0_0_4px_rgba(0,0,0,0.4))] object-contain z-30 hover:z-50 hover:scale-110 transition-all duration-900 cursor-pointer"
-/>
-
-    <div class="absolute top-[180px] left-1/2 -translate-x-1/2 w-[500px] font-['Sora'] text-white text-[13px] text-center z-50">
-    <p>         I have developed a range of skills in design, multimedia, and front-end development. 
-                I enjoy using creative tools to bring ideas to life through visual design, photo and 
-                video editing, and digital content creation. I also have experience building websites 
-                using HTML, CSS, and Tailwind CSS. I continuously explore new techniques and improve 
-                my abilities to create meaningful, creative, and functional digital experiences.</p>
-        </div>
-        
-
-    
-<section 
-    id="projects"
-    class="absolute top-[450px] w-full h-[2900px] bg-[#0001fc] m-0 p-0 overflow-hidden">
-
-    <!-- Concave top curve -->
-    <div class="absolute top-[-100px] left-[-10%] 
-        w-[120%] h-[200px] 
-        bg-white rounded-[50%] z-20">
+    <div class="flex flex-wrap justify-center gap-2 sm:gap-4 mt-8">
+        <img src="image/html.png" alt="HTML" class="w-16 sm:w-20 md:w-24 skill">
+        <img src="image/tailwind.png" alt="Tailwind" class="w-16 sm:w-20 md:w-24 skill">
+        <img src="image/css.png" alt="CSS" class="w-16 sm:w-20 md:w-24 skill">
+        <img src="image/figma.png" alt="Figma" class="w-16 sm:w-20 md:w-24 skill">
+        <img src="image/canva.png" alt="Canva" class="w-16 sm:w-20 md:w-24 skill">
+        <img src="image/lightroom.png" alt="Lightroom" class="w-16 sm:w-20 md:w-24 skill">
+        <img src="image/indesign.png" alt="InDesign" class="w-16 sm:w-20 md:w-24 skill">
+        <img src="image/photoshop.png" alt="Photoshop" class="w-16 sm:w-20 md:w-24 skill">
+        <img src="image/capcut.png" alt="CapCut" class="w-16 sm:w-20 md:w-24 skill">
     </div>
 
-    <div class="absolute bottom-[-100px] left-[-10%]
-    w-[120%] h-[200px]
-    bg-white rounded-[50%] z-20">
-</div>
+    <p class="bg-[#0001fc] text-white text-xs sm:text-[13px] leading-relaxed rounded-3xl px-6 py-8 sm:px-12 mt-8 max-w-[560px] mx-auto">
+        I have developed a range of skills in design, multimedia, and front-end development. I enjoy using creative
+        tools to bring ideas to life through visual design, photo and video editing, and digital content creation. I
+        also have experience building websites using HTML, CSS, and Tailwind CSS. I continuously explore new
+        techniques and improve my abilities to create meaningful, creative, and functional digital experiences.
+    </p>
+</section>
+<style>
+    .skill { object-fit: contain; filter: drop-shadow(0 0 4px rgba(0,0,0,.4)); transition: transform .3s; cursor: pointer; }
+    .skill:hover { transform: scale(1.1); }
+</style>
 
-    <!-- Laptop -->
-    <img
-        src="image/project.png"
-        class="absolute top-[-10px] left-1/2 -translate-x-1/2 w-[1000px] max-w-none h-auto object-contain z-30"
-    >
+<!-- PROJECTS -->
+<section id="projects" class="relative bg-[#0001fc] text-white mt-20 md:mt-32 overflow-hidden font-['Sora']">
+    <div class="absolute top-[-50px] md:top-[-100px] left-[-10%] w-[120%] h-[100px] md:h-[200px] bg-white rounded-[50%] z-20"></div>
+    <div class="absolute bottom-[-50px] md:bottom-[-100px] left-[-10%] w-[120%] h-[100px] md:h-[200px] bg-white rounded-[50%] z-20"></div>
 
-    <img
-        src="image/project label.png"
-        class="absolute top-[60px] left-1/2 -translate-x-1/2 w-[1000px] max-w-none h-auto object-contain z-30 hover:scale-110 transition-all duration-900"
-    >
+    <div class="relative z-30 max-w-[1300px] mx-auto px-4 sm:px-8 pt-24 md:pt-40 pb-28 md:pb-44">
 
-    <img
-        src="image/design label.png"
-        class="absolute top-[230px] left-[600px] -translate-x-1/2 w-[300px] max-w-none h-auto object-contain z-50 hover:scale-110 transition-all duration-900"
-    >
-
-    <img
-        src="image/layout label.png"
-        class="absolute top-[300px] left-[1000px] -translate-x-1/2 w-[300px] max-w-none h-auto object-contain z-50 hover:scale-110 transition-all duration-900"
-    >
-
-
-    <img
-    src="image/tabloid.png"
-    class="absolute top-[500px] left-[-100px] w-[1150px] max-w-none h-auto object-contain z-60  transition-all duration-900 ease-out
-    hover:-translate-y-3
-    hover:scale-110
-    hover:brightness-125
-    hover:drop-shadow-[0_0_15px_#00aaff]"
-    >
-
-    <img
-    src="image/line box.png"
-class = "absolute top-[580px] right-[-50px] w-[950px] z-50"
->
-
-<div class="absolute top-[650px] right-[200px] w-[450px] font-['Sora'] text-white z-50">
-
-        <p class="text-sm tracking-[4px] text-blue-200 mb-4">
-           PROJECT 01
-        </p>
-
-        <h1 class="text-5xl font-bold mb-6">
-            HSE Tabloid
-        </h1>
-
-        <p class="text-base leading-8 text-white/80 mb-8">
-            A campus newspaper issue showcasing news, stories,
-            and creative content through an organized and visually
-            engaging editorial layout.
-        </p>
-
-        <!-- ROLE -->
-        <div class="mb-6">
-            <h2 class="text-lg font-bold mb-2">My Role</h2>
-            <p class="text-white/80">
-                Layout Artist
-            </p>
+        <div class="relative flex justify-center">
+            <img src="image/project.png" alt="" class="w-full max-w-[1000px]">
+            <img src="image/project label.png" alt="Projects" class="absolute top-[6%] left-1/2 -translate-x-1/2 w-full max-w-[1000px] hover:scale-105 transition-all duration-300">
+            <img src="image/design label.png" alt="" class="hidden sm:block absolute top-[28%] left-[8%] w-[22%] hover:scale-110 transition-all duration-300">
+            <img src="image/layout label.png" alt="" class="hidden sm:block absolute top-[36%] right-[8%] w-[22%] hover:scale-110 transition-all duration-300">
         </div>
 
-        <!-- TOOLS -->
-        <div class="mb-8">
-            <h2 class="text-lg font-bold mb-2">Tools Used</h2>
-            <p class="text-white/80">
-                Canva · Adobe Photoshop · Adobe Indesign
-            </p>
-        </div>
+        <!-- Project 1 -->
+        <article class="mt-12 md:mt-20 flex flex-col md:flex-row items-center gap-8">
+            <img src="image/tabloid.png" alt="HSE Tabloid" class="w-full md:w-1/2 object-contain transition-all duration-300 hover:-translate-y-3 hover:scale-105 hover:brightness-125 hover:drop-shadow-[0_0_15px_#00aaff]">
+            <div class="line-box w-full md:w-1/2 p-6 sm:p-10 md:p-14 lg:p-20">
+                <p class="text-sm tracking-[4px] text-blue-200 mb-4">PROJECT 01</p>
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">HSE Tabloid</h1>
+                <p class="text-base leading-8 text-white/80 mb-8">A campus newspaper issue showcasing news, stories, and creative content through an organized and visually engaging editorial layout.</p>
+                <div class="mb-6"><h2 class="text-lg font-bold mb-2">My Role</h2><p class="text-white/80">Layout Artist</p></div>
+                <div><h2 class="text-lg font-bold mb-2">Tools Used</h2><p class="text-white/80">Canva · Adobe Photoshop · Adobe Indesign</p></div>
+            </div>
+        </article>
 
+        <!-- Project 2 -->
+        <article class="mt-16 md:mt-24 flex flex-col md:flex-row-reverse items-center gap-8">
+            <img src="image/creative gallery.png" alt="Creative Gallery" class="w-full md:w-1/2 object-contain transition-all duration-300 hover:-translate-y-3 hover:scale-105 hover:brightness-125 hover:drop-shadow-[0_0_15px_#00aaff]">
+            <div class="line-box w-full md:w-1/2 p-6 sm:p-10 md:p-14 lg:p-20">
+                <p class="text-sm tracking-[4px] text-blue-200 mb-4">PROJECT 02</p>
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">Creative Gallery</h1>
+                <p class="text-base leading-8 text-white/80 mb-8">A midterm project for ITE-1 showcasing my creative works and design skills through a visually appealing gallery layout.</p>
+                <div class="mb-6"><h2 class="text-lg font-bold mb-2">My Role</h2><p class="text-white/80">UI/UX Designer</p></div>
+                <div><h2 class="text-lg font-bold mb-2">Tools Used</h2><p class="text-white/80">CSS · HTML · Adobe Photoshop</p></div>
+            </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="mt-16 md:mt-24 flex flex-col md:flex-row items-center gap-8">
+            <img src="image/prototype.png" alt="HCI Prototype" class="w-full md:w-1/2 object-contain transition-all duration-300 hover:-translate-y-3 hover:scale-105 hover:brightness-125 hover:drop-shadow-[0_0_15px_#00aaff]">
+            <div class="line-box w-full md:w-1/2 p-6 sm:p-10 md:p-14 lg:p-20">
+                <p class="text-sm tracking-[4px] text-blue-200 mb-4">PROJECT 03</p>
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">HCI Prototype</h1>
+                <p class="text-base leading-8 text-white/80 mb-8">A prototype for a human-computer interaction project showcasing user interface and experience design principles.</p>
+                <div class="mb-6"><h2 class="text-lg font-bold mb-2">My Role</h2><p class="text-white/80">UI/UX Designer</p></div>
+                <div><h2 class="text-lg font-bold mb-2">Tools Used</h2><p class="text-white/80">Canva · Adobe Photoshop · Figma</p></div>
+            </div>
+        </article>
     </div>
-
-
- <img
-    src="image/creative gallery.png"
-    class="absolute top-[1400px] left-[400px] w-[1180px] max-w-none h-auto object-contain z-60  transition-all duration-900 ease-out
-    hover:-translate-y-3
-    hover:scale-110
-    hover:brightness-125
-    hover:drop-shadow-[0_0_15px_#00aaff]"
->
-<img
-    src="image/line box.png"
-class = "absolute top-[1330px] left-[-50px] w-[950px]"
->
-
-<div class="absolute top-[1400px] left-[200px] w-[450px] font-['Sora'] text-white z-50">
-
-        <p class="text-sm tracking-[4px] text-blue-200 mb-4">
-           PROJECT 02
-        </p>
-
-        <h1 class="text-5xl font-bold mb-6">
-            Creative Gallery
-        </h1>
-
-        <p class="text-base leading-8 text-white/80 mb-8">
-            A midterm project for ITE-1 showcasing
-            my creative works and design skills through 
-            a visually appealing gallery layout.
-        </p>
-
-        <!-- ROLE -->
-        <div class="mb-6">
-            <h2 class="text-lg font-bold mb-2">My Role</h2>
-            <p class="text-white/80">
-                UI/UX Designer
-            </p>
-        </div>
-
-        <!-- TOOLS -->
-        <div class="mb-8">
-            <h2 class="text-lg font-bold mb-2">Tools Used</h2>
-            <p class="text-white/80">
-                CSS · HTML · Adobe Photoshop
-            </p>
-        </div>
-
-    </div>
-
-    <img
-    src="image/prototype.png"
-    class="absolute top-[2000px] left-[50px] w-[850px] max-w-none h-auto object-contain z-60 transition-all duration-900 ease-out
-    hover:-translate-y-3
-    hover:scale-110
-    hover:brightness-125
-    hover:drop-shadow-[0_0_15px_#00aaff]"
-    >
-
-     <img
-    src="image/line box.png"
-class = "absolute top-[2080px] right-[10px] w-[950px] z-50"
->
-
-<div class="absolute top-[2150px] right-[250px] w-[450px] font-['Sora'] text-white z-50">
-
-        <p class="text-sm tracking-[4px] text-blue-200 mb-4">
-           PROJECT 03
-        </p>
-
-        <h1 class="text-5xl font-bold mb-6">
-            HCI Prototype
-        </h1>
-
-        <p class="text-base leading-8 text-white/80 mb-8">
-            A prototype for a human-computer interaction project showcasing
-            user interface and experience design principles.
-        </p>
-
-        <!-- ROLE -->
-        <div class="mb-6">
-            <h2 class="text-lg font-bold mb-2">My Role</h2>
-            <p class="text-white/80">
-                UI/UX Designer
-            </p>
-        </div>
-
-        <!-- TOOLS -->
-        <div class="mb-8">
-            <h2 class="text-lg font-bold mb-2">Tools Used</h2>
-            <p class="text-white/80">
-                Canva · Adobe Photoshop · Figma
-            </p>
-        </div>
-
-    </div>
-
-
 </section>
 
+<!-- CONTACTS -->
+<section id="contacts" class="bg-white px-4 sm:px-8 pt-16 md:pt-24 pb-16 flex flex-col items-center text-center">
+    <h1 class="text-[#0001fc] text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-wide mb-4">FOLLOW ME ON MY SOCIALS</h1>
+    <p class="text-gray-500 text-base sm:text-lg mb-5">Let's connect and stay in touch!</p>
 
-
-<section id="contacts" class="absolute top-[3400px] left-0 w-full min-h-[250px] bg-white flex flex-col justify-center items-center">
-
-    <!-- SOCIALS LABEL -->
-    <h1 class="font-['Sora'] text-[#0001fc] text-5xl font-extrabold tracking-widest mb-6">
-        FOLLOW ME ON MY SOCIALS
-    </h1>
-
-    <p class="font-['Sora'] text-gray-500 text-lg mb-5">
-    Let's connect and stay in touch!
-</p>
-
-    <div class="flex flex-wrap justify-center items-center gap-5 py-8">
-
-        <!-- PHONE -->
-        <a href="tel:09850649940"
-        class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#16a34a] to-[#4ade80] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 hover:shadow-lg transition duration-900">
-            <i class="fa-solid fa-phone"></i>
-            09850649940
+    <div class="flex flex-wrap justify-center gap-3 sm:gap-5 py-6 max-w-full text-sm sm:text-base">
+        <a href="tel:09850649940" class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#16a34a] to-[#4ade80] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 transition">
+            <i class="fa-solid fa-phone"></i> 09850649940
         </a>
-
-        <!-- FACEBOOK -->
-        <a href="https://www.facebook.com/rhenz.dublon.7"
-        class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0866ff] to-[#4599ff] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 hover:shadow-lg transition duration-900">
-            <i class="fa-brands fa-square-facebook"></i>
-            @Rhenz Dublon
+        <a href="https://www.facebook.com/rhenz.dublon.7" class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0866ff] to-[#4599ff] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 transition">
+            <i class="fa-brands fa-square-facebook"></i> @Rhenz Dublon
         </a>
-
-        <!-- INSTAGRAM -->
-        <a href="https://www.instagram.com/rhnzdbln/"
-        class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#833ab4] via-[#e1306c] to-[#f77737] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 hover:shadow-lg transition duration-900">
-            <i class="fa-brands fa-instagram"></i>
-            @rhnzdbln
+        <a href="https://www.instagram.com/rhnzdbln/" class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#833ab4] via-[#e1306c] to-[#f77737] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 transition">
+            <i class="fa-brands fa-instagram"></i> @rhnzdbln
         </a>
-
-        <!-- EMAIL -->
-        <a href="mailto:rhenzadrian17@gmail.com"
-        class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0001fc] to-[#4f46e5] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 hover:shadow-lg transition duration-900">
-            <i class="fa-solid fa-square-envelope"></i>
-            rhenzadrian17@gmail.com
+        <a href="mailto:rhenzadrian17@gmail.com" class="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0001fc] to-[#4f46e5] px-5 py-3 text-white font-semibold shadow-md hover:scale-105 transition break-all">
+            <i class="fa-solid fa-square-envelope"></i> rhenzadrian17@gmail.com
         </a>
-
-         <p class="font-['Sora'] text-[#0001fc] text-center text-4xl mt-[200px] mx-auto">
-    "Every experience is a new perspective, and every idea is an <br>
-    opportunity to create something meaningful."
-</p>
-
     </div>
+
+    <p class="text-[#0001fc] text-xl sm:text-3xl lg:text-4xl mt-12 md:mt-24 max-w-4xl">
+        "Every experience is a new perspective, and every idea is an opportunity to create something meaningful."
+    </p>
 </section>
 
+<!-- EXHIBIT -->
+<footer id="gallery" class="bg-[#0001fc] text-white px-4 sm:px-8 py-10 pb-14 flex flex-col items-center">
+    <img src="image/exhibit.png" alt="exhibit" class="w-full max-w-[1200px] max-h-[350px] object-contain hover:scale-105 transition-transform duration-300">
 
-<!-- MY EXHIBIT VISIT -->
-<section id="gallery" class="absolute top-[4100px] w-full min-h-[500px] bg-[#0001fc] flex flex-col justify-start items-center py-8 pb-12">
+    <p class="text-xl sm:text-3xl tracking-widest mt-2 mb-8 text-center">(DECEMBER 7, 2026)</p>
 
-    <!-- LABEL -->
-    <section class="relative w-full flex justify-center">
+    <p class="text-sm text-center max-w-[1050px] leading-relaxed mb-8">
+        The system I enjoyed the most was Singhvengers because it challenged my thinking and encouraged me to carefully
+        consider each answer to win the game. Through this experience, I learned that the game tests not only one's
+        knowledge but also problem-solving skills and critical thinking. It was both fun and challenging, allowing me
+        to appreciate the importance of creativity, logical reasoning, and making thoughtful decisions. Looking ahead,
+        I hope to develop an interactive game that challenges people to distinguish truth from misinformation in an
+        enjoyable and engaging way. This idea is deeply connected to my passion for journalism, as I believe such a
+        platform could encourage people to become more informed, critical, and vigilant citizens, especially in a
+        society where misinformation continues to spread.
+    </p>
 
-        <div class="w-[1200px] h-[350px] flex justify-center items-center hover:scale-105 transition-transform duration-300">
-    <img
-        src="image/exhibit.png"
-        alt="exhibit"
-        class="w-full h-full object-contain"
-    >
-</div>
-
-    </section>
-
-    <p class="font-['Sora'] text-white text-3xl tracking-widest mb-8 -mt-3">
-    (DECEMBER 7, 2026)
-</p>
-
-   <p class="font-['Sora'] text-white text-sm text-center max-w-[1050px] leading-relaxed mb-8 mx-auto">
-    The system I enjoyed the most was Singhvengers because it challenged my thinking and 
-    encouraged me to carefully consider each answer to win the game.
-
-    Through this experience, I learned that the game tests not only one's knowledge 
-    but also problem-solving skills and critical thinking. It was both fun and challenging, 
-    allowing me to appreciate the importance of creativity, logical reasoning, and 
-    making thoughtful decisions.
-
-    Looking ahead, I hope to develop an interactive game that challenges people to distinguish truth 
-    from misinformation in an enjoyable and engaging way. This idea is deeply connected to my passion 
-    for journalism, as I believe such a platform could encourage people to become more informed, 
-    critical, and vigilant citizens, especially in a society where misinformation continues to spread.
-</p>
-
-   
-<!-- THREE LANDSCAPE IMAGES WITH HOVER CAPTIONS -->
-<div class="flex justify-center items-center gap-8 ">
-
-    <!-- PHOTO 1 -->
-    <div class="group relative w-[350px] h-[200px] overflow-hidden rounded-xl shadow-md cursor-pointer">
-        <img src="image/photo_1.jpg"
-             alt="Exhibit photo 1"
-             class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
-
-        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-900 flex justify-center items-center p-5">
-            <p class="font-['Sora'] text-white text-center text-sm">
-                With my groupmates visiting multiple creative works in display.
-            </p>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 w-full max-w-[1100px]">
+        <div class="group relative aspect-[7/4] overflow-hidden rounded-xl shadow-md">
+            <img src="image/photo_1.jpg" alt="Exhibit photo 1" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+            <div class="absolute inset-0 flex items-end md:items-center justify-center p-4 bg-gradient-to-t from-black/80 to-transparent md:bg-black/60 md:opacity-0 md:group-hover:opacity-100 transition duration-300">
+                <p class="text-center text-sm">With my groupmates visiting multiple creative works in display.</p>
+            </div>
+        </div>
+        <div class="group relative aspect-[7/4] overflow-hidden rounded-xl shadow-md">
+            <img src="image/photo_2.jpg" alt="Exhibit photo 2" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+            <div class="absolute inset-0 flex items-end md:items-center justify-center p-4 bg-gradient-to-t from-black/80 to-transparent md:bg-black/60 md:opacity-0 md:group-hover:opacity-100 transition duration-300">
+                <p class="text-center text-sm">The room where we got to see interactive games.</p>
+            </div>
+        </div>
+        <div class="group relative aspect-[7/4] overflow-hidden rounded-xl shadow-md">
+            <img src="image/photo_3.jpg" alt="Exhibit photo 3" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+            <div class="absolute inset-0 flex items-end md:items-center justify-center p-4 bg-gradient-to-t from-black/80 to-transparent md:bg-black/60 md:opacity-0 md:group-hover:opacity-100 transition duration-300">
+                <p class="text-center text-sm">Trying out a game where I fight a robot.</p>
+            </div>
         </div>
     </div>
-
-    <!-- PHOTO 2 -->
-    <div class="group relative w-[350px] h-[200px] overflow-hidden rounded-xl shadow-md cursor-pointer">
-        <img src="image/photo_2.jpg"
-             alt="Exhibit photo 2"
-             class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
-
-        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-900 flex justify-center items-center p-5">
-            <p class="font-['Sora'] text-white text-center text-sm">
-                The room where we got to see interactive games.
-            </p>
-        </div>
-    </div>
-
-    <!-- PHOTO 3 -->
-    <div class="group relative w-[350px] h-[200px] overflow-hidden rounded-xl shadow-md cursor-pointer">
-        <img src="image/photo_3.jpg"
-             alt="Exhibit photo 3"
-             class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
-
-        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-900 flex justify-center items-center p-5">
-            <p class="font-['Sora'] text-white text-center text-sm">
-                Trying out a game where I fight a robot.
-            </p>
-        </div>
-    </div>
-
-</div>
-
-
-</section>
-
-
-</section>
-
-
-</body>
+</footer>
 </html>
