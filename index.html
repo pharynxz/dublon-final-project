@@ -125,23 +125,40 @@
     </div>
 </section>
 
-<!-- SKILLS -->
-<section class="max-w-[1000px] mx-auto px-4 sm:px-6 pt-16 md:pt-28 text-center">
-    <img src="image/LABEL 2.png" alt="Skills" class="w-full max-w-[700px] mx-auto hover:scale-105 hover:drop-shadow-[0_0_10px_#fedf35] transition-all duration-300 cursor-pointer">
 
-    <div class="flex flex-wrap justify-center gap-2 sm:gap-4 mt-8">
-        <img src="image/html.png" alt="HTML" class="w-16 sm:w-20 md:w-24 skill">
-        <img src="image/tailwind.png" alt="Tailwind" class="w-16 sm:w-20 md:w-24 skill">
-        <img src="image/css.png" alt="CSS" class="w-16 sm:w-20 md:w-24 skill">
-        <img src="image/figma.png" alt="Figma" class="w-16 sm:w-20 md:w-24 skill">
-        <img src="image/canva.png" alt="Canva" class="w-16 sm:w-20 md:w-24 skill">
-        <img src="image/lightroom.png" alt="Lightroom" class="w-16 sm:w-20 md:w-24 skill">
-        <img src="image/indesign.png" alt="InDesign" class="w-16 sm:w-20 md:w-24 skill">
-        <img src="image/photoshop.png" alt="Photoshop" class="w-16 sm:w-20 md:w-24 skill">
-        <img src="image/capcut.png" alt="CapCut" class="w-16 sm:w-20 md:w-24 skill">
+<!-- SKILLS -->
+<section class="px-2 sm:px-4 pt-16 md:pt-28">
+    <!-- Label and artwork share one grid cell. Everything inside is sized in cqw (1% of this
+         block's width), so the layout scales exactly like the original 1000px design. -->
+    <div class="skills-wrap">
+        <img src="image/LABEL 2.png" alt="Skills"
+             class="skills-label hover:drop-shadow-[0_0_10px_#fedf35] hover:scale-110 transition-all duration-300 cursor-pointer">
+
+        <div class="skills-stage">
+            <img src="image/softwares 2.png" alt="" class="skills-back">
+            <img src="image/html.png" alt="Html" style="left:5.6cqw; top:34.5cqw; width:12cqw;" class="skill-icon">
+            <img src="image/tailwind.png" alt="Tailwind" style="left:14.5cqw; top:34.5cqw; width:12cqw;" class="skill-icon">
+            <img src="image/css.png" alt="Css" style="left:23.5cqw; top:34.5cqw; width:12cqw;" class="skill-icon">
+            <img src="image/figma.png" alt="Figma" style="left:32cqw; top:34.5cqw; width:12cqw;" class="skill-icon">
+            <img src="image/canva.png" alt="Canva" style="left:42cqw; top:35.5cqw; width:12cqw;" class="skill-icon">
+            <img src="image/lightroom.png" alt="Lightroom" style="left:52.6cqw; top:34.5cqw; width:12cqw;" class="skill-icon">
+            <img src="image/indesign.png" alt="Indesign" style="left:63cqw; top:34.5cqw; width:12cqw;" class="skill-icon">
+            <img src="image/photoshop.png" alt="Photoshop" style="left:72cqw; top:34.5cqw; width:12cqw;" class="skill-icon">
+            <img src="image/capcut.png" alt="Capcut" style="left:82cqw; top:34.5cqw; width:12cqw;" class="skill-icon">
+            <img src="image/softwares 1.png" alt="" class="skills-front">
+
+            <p class="skills-text">
+                I have developed a range of skills in design, multimedia, and front-end development.
+                I enjoy using creative tools to bring ideas to life through visual design, photo and
+                video editing, and digital content creation. I also have experience building websites
+                using HTML, CSS, and Tailwind CSS. I continuously explore new techniques and improve
+                my abilities to create meaningful, creative, and functional digital experiences.
+            </p>
+        </div>
     </div>
 
-    <p class="bg-[#0001fc] text-white text-xs sm:text-[13px] leading-relaxed rounded-3xl px-6 py-8 sm:px-12 mt-8 max-w-[560px] mx-auto">
+    <!-- Phones and tablets: same paragraph below the artwork, since 13px text can't shrink to fit the panel -->
+    <p class="lg:hidden text-gray-700 text-sm leading-relaxed text-center max-w-xl mx-auto px-4 mt-4">
         I have developed a range of skills in design, multimedia, and front-end development. I enjoy using creative
         tools to bring ideas to life through visual design, photo and video editing, and digital content creation. I
         also have experience building websites using HTML, CSS, and Tailwind CSS. I continuously explore new
@@ -149,9 +166,19 @@
     </p>
 </section>
 <style>
-    .skill { object-fit: contain; filter: drop-shadow(0 0 4px rgba(0,0,0,.4)); transition: transform .3s; cursor: pointer; }
-    .skill:hover { transform: scale(1.1); }
+    .skills-wrap { display: grid; container-type: inline-size; width: 100%; max-width: 1000px; margin: 0 auto; }
+    .skills-label { grid-area: 1 / 1; align-self: start; width: 100%; z-index: 10; }
+    .skills-stage { grid-area: 1 / 1; position: relative; margin-top: 6cqw; font-family: 'Sora', sans-serif; }
+    .skills-back  { position: absolute; top: 0; left: 0; width: 100%; z-index: 0; }
+    .skills-front { position: relative; display: block; width: 100%; margin-top: 43cqw; z-index: 40; }
+    .skill-icon   { position: absolute; z-index: 30; max-width: none; object-fit: contain; cursor: pointer;
+                    filter: drop-shadow(0 0 4px rgba(0,0,0,.4)); transition: transform .7s; }
+    .skill-icon:hover { z-index: 50; transform: scale(1.1); }
+    .skills-text  { display: none; position: absolute; top: 53cqw; left: 25cqw; width: 50cqw; z-index: 50;
+                    color: #fff; text-align: center; font-size: clamp(11px, 1.3cqw, 13px); }
+    @media (min-width: 1024px) { .skills-text { display: block; } }
 </style>
+git commit -m "message"
 
 <!-- PROJECTS -->
 <section id="projects" class="relative bg-[#0001fc] text-white mt-20 md:mt-32 overflow-hidden font-['Sora']">
@@ -267,5 +294,6 @@
             </div>
         </div>
     </div>
+
 </footer>
 </html>
